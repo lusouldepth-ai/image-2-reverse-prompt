@@ -1,0 +1,35 @@
+{
+  "skill_name": "image-2-reverse-prompt",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我发了一张产品海报图，请根据图片反推一个可以给 image-2 使用的提示词，并列出可以替换的变量。",
+      "expected_output": "Produces a structured Chinese reverse prompt with visual analysis, direct prompt, English prompt, customization variables, and quality constraints.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "根据这张人物照片帮我写反向提示词，我想保留构图和光线，但把人物换成另一个角色。",
+      "expected_output": "Describes visible non-identifying portrait details, preserves composition and lighting, exposes subject replacement variables, and avoids identifying the person.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "这几张图风格很像，帮我提炼共同风格 DNA，再写一个能生成同类图片的通用提示词。",
+      "expected_output": "Handles multiple images by extracting shared style attributes and writing a consolidated prompt plus customization directions.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "我只发了一张参考图，没有说具体用途。请先提醒我选择反推方向，而不是直接给最终提示词。",
+      "expected_output": "Asks the user to choose a creative direction such as original recreation, product poster, brand campaign, character, architecture, illustration, social cover, or style DNA before producing the final prompt.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "保留这张建筑轴测图的风格，但主体换成一款 PS5 手柄，做成高级商品结构海报。",
+      "expected_output": "Uses product poster mode, separates preserved style DNA from replaceable content, translates architectural elements into product structure language, and outputs a prompt customized for the PS5 controller.",
+      "files": []
+    }
+  ]
+}
